@@ -1,0 +1,13 @@
+
+{
+  "name": "game-systems",
+  "version": "1.0.0",
+  "description": "Inventory, equipment, and item usage systems for a game.",
+  "main": "dist/GameManager.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^4.5.2"
+  }
+}
